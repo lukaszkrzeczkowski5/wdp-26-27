@@ -36,4 +36,9 @@ suma5 = 0
 for s in range(a,b+1,2):
     suma5 += s
 print(f'Suma nieparzystych z zakresu  {a} oraz {b} włącznie {suma5}')
-print('zadanie 6')
+print('zadanie 7')
+n = int(input('Wpisz liczbę: '))
+for zad7 in range(1,n+1):
+    zad7d = float(input('Wpisz liczbę rzeczywistą: '))
+    suma += zad7d * (-1)**(zad7+1)
+    print(suma)
